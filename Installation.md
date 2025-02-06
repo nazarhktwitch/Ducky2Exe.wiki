@@ -30,6 +30,8 @@ Build executable using PyInstaller:
 pyinstaller --noconfirm --onefile --windowed --icon="icon.png" --name="Ducky2Python" --add-data="icon.png;." --hidden-import=PySide6 --hidden-import=pyautogui --hidden-import=keyboard --collect-all=PySide6 --collect-all=pyautogui --collect-all=keyboard --clean Ducky2Exe.py
 ```
 
+Or execute ready script for your os (build.ps1 for Windows, build.sh for Linux and MacOS)
+
 ## Quick Start ⚡
 
 Don't want to install Python and requirements? Download the ready-to-use executable:
